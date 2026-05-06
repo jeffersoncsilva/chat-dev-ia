@@ -1,0 +1,123 @@
+Política de Privacidade
+
+Última atualização: 06 de maio de 2026
+
+Esta Política de Privacidade descreve como o aplicativo (“Aplicativo”) coleta, utiliza, armazena e protege as informações dos usuários. Ao utilizar o Aplicativo, você concorda com os termos desta Política de Privacidade.
+
+1. Informações Coletadas
+
+O Aplicativo pode coletar os seguintes tipos de informações:
+
+1.1 Informações fornecidas pelo usuário
+
+Podem incluir:
+
+Nome
+Endereço de e-mail
+Foto de perfil
+Informações preenchidas em formulários do aplicativo
+1.2 Informações coletadas automaticamente
+
+O Aplicativo pode coletar automaticamente:
+
+Modelo do dispositivo
+Sistema operacional
+Identificadores do dispositivo
+Endereço IP
+Dados de uso e interação com o aplicativo
+Logs de erros e falhas
+1.3 Permissões do dispositivo
+
+Dependendo das funcionalidades utilizadas, o Aplicativo pode solicitar permissões como:
+
+Acesso à internet
+Câmera
+Armazenamento
+Localização
+Microfone
+Notificações
+
+Essas permissões são utilizadas exclusivamente para fornecer os recursos do Aplicativo.
+
+2. Uso das Informações
+
+As informações coletadas podem ser utilizadas para:
+
+Fornecer e manter o funcionamento do Aplicativo
+Melhorar a experiência do usuário
+Corrigir erros e falhas
+Personalizar funcionalidades
+Enviar notificações relacionadas ao serviço
+Garantir segurança e prevenção contra fraudes
+3. Compartilhamento de Informações
+
+As informações dos usuários não são vendidas.
+
+O Aplicativo poderá compartilhar dados apenas:
+
+Quando exigido por lei
+Para proteger direitos legais
+Com provedores de serviços essenciais para funcionamento do Aplicativo (como hospedagem, analytics e notificações)
+Mediante consentimento do usuário
+4. Serviços de Terceiros
+
+O Aplicativo pode utilizar serviços de terceiros, como:
+
+Google Play Services
+Firebase
+Google Analytics for Firebase
+AdMob
+APIs externas
+
+Esses serviços podem coletar informações conforme suas próprias políticas de privacidade.
+
+5. Segurança das Informações
+
+São adotadas medidas técnicas e administrativas adequadas para proteger os dados dos usuários contra acesso não autorizado, alteração, divulgação ou destruição.
+
+Apesar dos esforços de segurança, nenhum método de transmissão ou armazenamento eletrônico é totalmente seguro.
+
+6. Retenção de Dados
+
+As informações serão mantidas apenas pelo tempo necessário para:
+
+Fornecer os serviços do Aplicativo
+Cumprir obrigações legais
+Resolver disputas
+Fazer cumprir acordos
+7. Direitos do Usuário
+
+O usuário poderá solicitar:
+
+Acesso aos seus dados
+Correção de dados incorretos
+Exclusão de dados pessoais
+Revogação do consentimento
+
+As solicitações podem ser feitas através do contato informado nesta política.
+
+8. Privacidade Infantil
+
+O Aplicativo não se destina a menores de 13 anos e não coleta intencionalmente dados de crianças.
+
+Caso seja identificado o envio de dados por menores, tais informações serão removidas.
+
+9. Alterações nesta Política
+
+Esta Política de Privacidade poderá ser atualizada periodicamente. Recomendamos a revisão frequente desta página.
+
+As alterações entram em vigor imediatamente após sua publicação.
+
+10. Contato
+
+Em caso de dúvidas sobre esta Política de Privacidade, entre em contato:
+
+E-mail: jefferson.c.silva@outlook.com
+
+Política de Exclusão de Dados (Opcional para Google Play)
+
+Os usuários podem solicitar a exclusão de seus dados enviando um e-mail para:
+
+jefferson.c.silva@outlook.com
+
+A solicitação será processada em até 30 dias.
